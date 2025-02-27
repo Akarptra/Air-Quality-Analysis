@@ -3,7 +3,7 @@
 
 ![Air quality analysis at several district on the Beijing Dashboard](dashboard.gif)
 
-[E-Commerce Data Dashboard Streamlit App](https://e-commerce-data-analyst.streamlit.app/)
+[Analysis of air quality in several districts in Beijing Dashboard Streamlit App](https://air-quality-analysis-beijing.streamlit.app/)
 
 ## Table of Contents
 - [Overview](#overview)
@@ -24,11 +24,11 @@ Welcome to the air quality data analysis project! In this project, I analyzed ai
 ## Installation
 1. Clone this repository to your local machine:
 ```
-git clone https://github.com/mhdhfzz/data-analyst-dicoding.git
+git clone https://github.com/Akarptra/Air-Quality-Analysis.git
 ```
 2. Go to the project directory
 ```
-cd Analysis Data
+cd Air-Quality-Analysis
 ```
 3. Install the required Python packages by running:
 ```
