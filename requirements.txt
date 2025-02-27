@@ -5,3 +5,4 @@ seaborn
 folium
 streamlit
 ipython
+streamlit-folium
