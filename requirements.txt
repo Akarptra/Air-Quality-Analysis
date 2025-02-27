@@ -1,8 +1,10 @@
-matplotlib
-numpy
 pandas
+numpy
+matplotlib
 seaborn
-folium
 streamlit
-ipython
 streamlit-folium
+folium
+geopy
+jupyter
+geopandas
