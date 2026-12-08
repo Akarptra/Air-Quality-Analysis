@@ -130,7 +130,7 @@ average_pm25_cleaned = {
 average_pm25 = filtered_data_geo.groupby('station')['PM2.5'].mean().to_dict()
 
 # Membuat peta
-m = folium.Map(location=[39.9, 116.4], zoom_start=12, tiles='CartoDB positron')
+m = folium.Map(location=[39.9, 116.4], zoom_start=12, tiles='OpenStreetMap')
 
 # Fungsi untuk menentukan warna berdasarkan PM2.5
 def get_pm25_color(pm25):
